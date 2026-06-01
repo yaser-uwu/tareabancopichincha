@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">tareabancopichincha</string>
+
+    <string name="login_version">Versión: 9.5.0</string>
+    <string name="login_security_msg">Cuida tus contraseñas, no las compartas con nadie.</string>
+
+    <string name="login_card_user">Usuario y contraseña</string>
+    <string name="login_card_biometrics">Huella / Face ID</string>
+    <string name="login_card_pin">Pin de 6 dígitos</string>
+
+    <string name="login_action_location">Ubícanos</string>
+    <string name="login_action_digital_key">Clave digital</string>
+    <string name="login_action_call">Llámanos</string>
+
+    <string name="login_other_user">¿Ingresar con otro usuario?</string>
+
+    <string name="cd_logo">Logo</string>
+    <string name="cd_login_illustration">Ilustración de inicio de sesión</string>
+</resources>

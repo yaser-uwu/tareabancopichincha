@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Branding-ish palette for the login mock (adjust if needed) -->
+    <color name="brand_blue">#0B2D5C</color>
+    <color name="brand_blue_soft">#2F5E9B</color>
+    <color name="brand_yellow">#F5C400</color>
+
+    <color name="text_primary">#0B2D5C</color>
+    <color name="text_secondary">#6B7A90</color>
+    <color name="surface_card">#FFFFFFFF</color>
+    <color name="divider_soft">#E8EEF6</color>
+</resources>

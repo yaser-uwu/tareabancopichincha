@@ -1,9 +1,9 @@
 Tarea Banco Pichincha
-Este repositorio es la tarea de diseño responsivo para Android. La idea fue armar la pantalla de inicio de sesión parecida a la app del Banco Pichincha (solo la parte visual, no hace login ni nada por el estilo).
 
-Es un proyecto académico, no es la app oficial del banco.
+Este repositorio es la tarea de diseño responsivo para Android. La idea fue armar la pantalla de inicio de sesión parecida a la app del Banco Pichincha.
 
 Qué hace la app
+
 Al abrirla se ve una sola pantalla con:
 
 el logo arriba y la versión (9.5.0),
